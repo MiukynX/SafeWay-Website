@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="SafeWay — мобильное приложение для личной безопасности. GPS, карта и SOS.">
+  <title>SafeWay — Personal Safety</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#home" aria-label="SafeWay home"><span>✦</span> SafeWay<span class="dot">.</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  <nav class="nav" id="mainNav">
+    <a href="#features" data-i18n="navFeatures">Возможности</a>
+    <a href="#about" data-i18n="navAbout">О проекте</a>
+    <a href="#developer" data-i18n="navDeveloper">Разработчик</a>
+    <a href="#download" data-i18n="navDownload">Скачать</a>
+  </nav>
+  <div class="header-actions">
+    <div class="language-wrap">
+      <button class="language-btn" id="languageBtn" aria-expanded="false">RU ▾</button>
+      <div class="language-menu" id="languageMenu">
+        <button type="button" data-lang="ru">🇷🇺 Русский</button>
+        <button type="button" data-lang="kk">🇰🇿 Қазақша</button>
+        <button type="button" data-lang="en">🇬🇧 English</button>
+      </div>
+    </div>
+    <a class="header-cta" href="#download" data-i18n="getApp">Скачать</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero section-wrap" id="home">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">МОБИЛЬНОЕ ПРИЛОЖЕНИЕ БЕЗОПАСНОСТИ</span></div>
+      <h1><span data-i18n="heroLine1">Твоя безопасность.</span><br><span class="gradient" data-i18n="heroLine2">Наш приоритет.</span></h1>
+      <p class="lead" data-i18n="heroDescription">Оставайся на связи и чувствуй себя защищённо. Твой персональный помощник по безопасности.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="./SafeWay.apk" download><span>↓</span><span data-i18n="downloadNow">Скачать APK</span></a>
+        <a class="btn btn-ghost" href="#features" data-i18n="explore">Возможности ↓</a>
+      </div>
+      <p class="availability"><span>●</span><span data-i18n="androidNote">Доступно для Android</span></p>
+    </div>
+    <div class="hero-art" aria-label="Иллюстрация приложения SafeWay">
+      <div class="orb"></div>
+      <div class="phone">
+        <div class="phone-status"><span>9:41</span><span>● ● ●</span></div>
+        <div class="app-mark">✦</div>
+        <h2>SafeWay</h2>
+        <p class="phone-subtitle" data-i18n="phoneSubtitle">Твой помощник по безопасности</p>
+        <div class="fake-map"><span class="map-cross">＋</span><span class="map-location">●</span><small>SafeWay Map</small></div>
+        <div class="sos-circle">SOS</div>
+        <p class="phone-caption" data-i18n="phoneStatus">Твоя безопасность важна</p>
+      </div>
+      <div class="float-card float-left"><b>⌖</b><span><strong>GPS</strong><small data-i18n="locationStatus">Геолокация</small></span></div>
+      <div class="float-card float-right"><b>✓</b><span><strong>SafeWay</strong><small data-i18n="safetyStatus">Личная безопасность</small></span></div>
+    </div>
+  </section>
+
+  <section class="section-wrap section" id="features">
+    <div class="section-heading">
+      <span class="section-tag" data-i18n="featuresTag">ВОЗМОЖНОСТИ</span>
+      <h2 data-i18n="featuresTitle">Безопасность в каждой детали.</h2>
+      <p data-i18n="featuresDescription">Инструменты, которые помогают оставаться на связи и чувствовать себя защищённо.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card"><div class="feature-icon">⌖</div><h3>GPS Tracking</h3><p data-i18n="gpsText">Определение местоположения и отслеживание позиции.</p><span class="number">01</span></article>
+      <article class="feature-card"><div class="feature-icon">⌑</div><h3>Live Map</h3><p data-i18n="mapText">Просмотр местоположения на интерактивной карте.</p><span class="number">02</span></article>
+      <article class="feature-card"><div class="feature-icon">⚡</div><h3>SOS Alert</h3><p data-i18n="sosText">Экстренное оповещение, когда нужна помощь.</p><span class="number">03</span></article>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="section-wrap about-grid">
+      <div class="about-art"><div class="orbit"><span class="orbit-center">✦</span><span class="orbit-label gps">GPS</span><span class="orbit-label sos">SOS</span><span class="orbit-label map">MAP</span></div></div>
+      <div class="about-copy">
+        <span class="section-tag" data-i18n="aboutTag">О ПРОЕКТЕ SAFEWAY</span>
+        <h2 data-i18n="aboutTitle">Технологии, которые заботятся.</h2>
+        <p data-i18n="aboutText">SafeWay — мобильное приложение для личной безопасности, объединяющее полезные инструменты в одном удобном месте.</p>
+        <ul class="check-list">
+          <li data-i18n="pointOne">Простой и удобный интерфейс</li>
+          <li data-i18n="pointTwo">Функции на основе геолокации</li>
+          <li data-i18n="pointThree">Функция экстренного SOS</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-wrap developer-section section" id="developer">
+    <span class="section-tag" data-i18n="developerTag">АВТОР ПРОЕКТА</span>
+    <h2 data-i18n="developerTitle">Познакомьтесь с разработчиком.</h2>
+    <p data-i18n="developerDescription">Человек, стоящий за SafeWay.</p>
+    <button class="btn btn-primary developer-open" id="openDeveloper" type="button"><span>✦</span><span data-i18n="developerButton">О разработчике</span></button>
+  </section>
+
+  <section class="section-wrap download-section section" id="download">
+    <div class="download-panel">
+      <span class="section-tag" data-i18n="downloadTag">НАЧНИ СЕЙЧАС</span>
+      <h2 data-i18n="downloadTitle">Возьми SafeWay с собой.</h2>
+      <p data-i18n="downloadDescription">Скачай приложение для Android и познакомься с его возможностями.</p>
+      <a class="btn btn-primary download-button" href="./SafeWay.apk" download><span>↓</span><span data-i18n="downloadButton">Скачать для Android</span></a>
+      <div class="file-tags"><span>ANDROID</span><span>APK</span><span>FREE</span></div>
+      <div class="qr-panel">
+        <div id="qrcode" aria-label="QR-код сайта"></div>
+        <div class="qr-copy"><strong data-i18n="qrTitle">Открой SafeWay через QR</strong><p data-i18n="qrDescription">Отсканируй QR-код камерой телефона, чтобы открыть страницу загрузки.</p></div>
+      </div>
+      <p class="qr-warning" id="qrWarning" data-i18n="qrWarning">QR-код появится после публикации сайта в интернете.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="logo" href="#home"><span>✦</span> SafeWay<span class="dot">.</span></a>
+  <p data-i18n="footerText">Твоя безопасность. Наш приоритет.</p>
+  <small>© 2026 SafeWay</small>
+</footer>
+
+<div class="modal" id="developerModal" role="dialog" aria-modal="true" aria-labelledby="developerName">
+  <div class="modal-card">
+    <button class="modal-close" id="closeDeveloper" type="button" aria-label="Закрыть">×</button>
+    <div class="portrait"><img src="my-photo.jpg" id="developerImage" alt="Фотография Алишера"><span id="photoFallback">A</span></div>
+    <span class="section-tag">SAFEWAY DEVELOPER</span>
+    <h2 id="developerName">Alisher</h2>
+    <p class="developer-role" data-i18n="developerRole">Разработчик SafeWay</p>
+    <p class="developer-bio" data-i18n="developerBio">Я разработал SafeWay как мобильное приложение для личной безопасности с использованием современных технологий.</p>
+    <div class="tech-tags"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>OpenStreetMap</span></div>
+  </div>
+</div>
+</body>
+</html>
